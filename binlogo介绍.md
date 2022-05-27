@@ -1,0 +1,1 @@
+binlogo是一个解析MySQL增量数据并将结果发送给诸如消息队列的中间件。基于MySQL的binlog日志实现。
