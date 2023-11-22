@@ -1,9 +1,1 @@
-Binlogo是一个基于MySQL的binlog开发的数据同步中间件。同步binlog的事件，把其中涉及到表的增量数据
-处理成易于理解的文本信息，并将这些增量数据发送到消息队列等地方。常见应用如，MySQL到异构数据库的同步等。
-
-* 分布式，多节点提高可用性。集群的数据存储在ETCD中。
-* 图形化控制台(支持中文和英文)，可以在控制台完成各项配置，开启或停止同步等。可以在控制台观测数据流水线、集群、节点、全局事件等。
-
-### 建议&问题反馈
-* 欢迎提交bug或需求: [GitHub Issue](https://github.com/jin06/binlogo/issues)
-* 如果有疑问可以直接联系我: jinlong4696@163.com
+* [Home](https://github.com/jin06/binlogo/tree/master/docs/wiki)
